@@ -1,0 +1,28 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.dbmdl
+project.lock.json
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Secrets
+appsettings.*.local.json
+*.pfx
+
+# Logs
+*.log
